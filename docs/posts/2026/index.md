@@ -34,7 +34,7 @@ and extensive bird life.
 At an Air BNB in Wentworth Falls we were serenaded by a pair of [Pied Currawongs](https://en.wikipedia.org/wiki/Pied_currawong). Notice how
 this cute couple are finishing each others sentences:
 
-<video width="1040" height="429" controls autoplay muted loop>
+<video width="1040" height="584" controls autoplay muted loop>
 <source src="Currawongs.mp4" type="video/mp4">
 Your browser does not support the video tag
 </video>
