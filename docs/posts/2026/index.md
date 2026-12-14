@@ -21,7 +21,7 @@ up, this was his back yard! He misses it a lot.
 
 ![BlueMountains](BlueMountains.png)
 
-We found some excellent specimens of the NSW state flower, the Waratah!
+We found some excellent specimens of the New South Wales state flower, the Waratah!
 
 ![Waratah](Waratah.png)
 
@@ -54,7 +54,7 @@ rain forests with many waterfalls:
 
 ![Waterfalls](Waterfalls.png)
 
-From NSW we drive up to Queensland to meet more family and stayed at one of our favorite places on Mount Tamborine, just south of Brisbane.
+From New South Wales we drive up to Queensland to meet more family and stayed at one of our favorite places on Mount Tamborine, just south of Brisbane.
 
 ![MtTamborine](MtTamborine.png)
 
