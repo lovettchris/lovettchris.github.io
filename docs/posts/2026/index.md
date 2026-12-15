@@ -10,14 +10,17 @@ project at Apple in Cupertino.
 
 Earlier in the year Chris & Heidi attended an offsite in Texas (marriage retreat) and rediscovered why we merged our individual companies and returned energized and ready to take our enterprise to the next level.
 
-In August Heidi took some of her robot club kids on another trip to Africa which was a big success, bringing renewed energy to the robotics program in Botswana.
+In January Heidi escorted her Uncle and Aunt on a trip to Botswana Africa which was a big success, bringing great joy to her extended family that lives there. Heidi's Aunt Teresa is from Botswana.
 
-This year Chris was offered voluntary retirement and took it in July, subsequently Heidi and Chris traveled to Grand Teton National Park, Yellowstone and Australia for some nice extended vacation time. Both trips were amazing, fun, smooth, and generally wonderful. We live on an amazing planet!
+We have also joined a new church called [Compass City Church](https://www.compasscity.org/), which is
+full of young people, a vibrant and talented group.
+
+This year Chris was offered voluntary retirement and took it in July, subsequently Heidi and Chris traveled to Grand Teton National Park, Yellowstone and Australia for some nice extended vacation time. Both trips were amazing, fun, smooth, and generally wonderful. We live on an amazing planet!  We confirmed that flying
+Business Class make the 14 hour flight to Sydney almost tolerable.
 
 Looking forwards, Chris is putting all his little AI minions to work on independent software projects that help make the world a better place and Heidi is continuing her most excellent adventures with FFI and First Robotics.
 
-In Australia we saw too many beautiful places to share them all, but here's a few to whet your appetite. The Blue Mountains is where Chris grew
-up, this was his back yard! He misses it a lot.
+In Australia we saw too many beautiful places to share them all, but here's a few to whet your appetite. The Blue Mountains is where Chris grew up, this was his back yard! He misses it a lot.
 
 ![BlueMountains](BlueMountains.png)
 
@@ -63,5 +66,10 @@ strangler fig covered in epiphytes, birds nest ferns and stag horns:
 
 ![StranglerFig.png](StranglerFig.png)
 
-If you are planning to see Australia we'd be happy to share some of our
-favorite places.
+Australia also has amazing butterflies, this is Chris' favorite male Richmond Birdwing Butterfly,
+which is an endangered species, so it was a rare special treat to see one.  We actually
+went to a special place and saw lots of them.
+
+![Birdwing](Birdwing.png)
+
+If you are planning to see Australia we'd be happy to share some of our favorite places.
